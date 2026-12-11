@@ -1,6 +1,6 @@
 # The Legacy Fix — a ProoV Guided Project, powered by IBM Bob
 
-This repo is the starting point of [The Legacy Fix](https://projectstudy.in/explore/experience-legacy-fix), a ProoV
+This repo is the starting point of [The Legacy Fix](https://goproov.com/explore/experience-legacy-fix), a ProoV
 challenge. You are fixing **KM-Wächter**, the service that decides when each of Vossberg
 Mobility's 6,000 cars needs a service and prints the nightly fleet-health report. It has
 hidden bugs, several tests fail, and the code is written in an old style. Your job is to
@@ -43,4 +43,4 @@ this template.
 
 ---
 
-This challenge is part of the ProoV project "The Legacy Fix" — https://projectstudy.in/explore/experience-legacy-fix
+This challenge is part of the ProoV project "The Legacy Fix" — https://goproov.com/explore/experience-legacy-fix
